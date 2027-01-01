@@ -1,28 +1,28 @@
 class LuxMux < Formula
   desc "Terminal multiplexer and agent workspace for Bright and other terminals"
   homepage "https://github.com/moonbase2090/lux-releases"
-  version "0.1.5"
+  version "0.1.6"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.5/lux-v0.1.5-aarch64-apple-darwin.tar.gz"
-      sha256 "1f34b1e5a1ad5f0434aa4ebe84a784bf2faee077b4f37d783d7e514d700c3808"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-aarch64-apple-darwin.tar.gz"
+      sha256 "2517877605eeccc24ba8010f34d0b585f9acd89b4966c3e13b710fc35c91d82f"
     end
     on_intel do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.5/lux-v0.1.5-x86_64-apple-darwin.tar.gz"
-      sha256 "66179d7a541e22cbfa3655a0895781721b8177c81ade97bfba8b1973ad572842"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-x86_64-apple-darwin.tar.gz"
+      sha256 "6a7e047f3ef11c79cea10185e782dc79ad9660d94cebf6293e949e68bb491816"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.5/lux-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "29476c6dfc4726861c8bf3793d58de709cab59b29597f63428132ffc551cfc23"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5feb0ef90875491912b88fa35ab27582564688a96bb3a84f88907bb489a37852"
     end
     on_intel do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.5/lux-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "164998238f309ef30f8f1264f6db195df8db4d9e1d8ff16d348042f484abbb1c"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "189e380a5f4c69231cb7b47991908215d1ffdec26566f47382a052eb90552b95"
     end
   end
 
