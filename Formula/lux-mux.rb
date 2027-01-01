@@ -1,28 +1,28 @@
 class LuxMux < Formula
   desc "Terminal multiplexer and agent workspace for Bright and other terminals"
   homepage "https://github.com/moonbase2090/lux-releases"
-  version "0.1.8"
+  version "0.1.9"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.8/lux-v0.1.8-aarch64-apple-darwin.tar.gz"
-      sha256 "4abfa98fc7aaed4d1bc55ebd08a2a003dc528f8ceb526d179f16bf373898f27f"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.9/lux-v0.1.9-aarch64-apple-darwin.tar.gz"
+      sha256 "2b17873b598743f7ec922dcf2a36fcc063a41ae31b421ac7298632d4f1219db5"
     end
     on_intel do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.8/lux-v0.1.8-x86_64-apple-darwin.tar.gz"
-      sha256 "86ffe9a62ceffb0c514dc9c068302b1156da8054236383d75f3200794c87eb61"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.9/lux-v0.1.9-x86_64-apple-darwin.tar.gz"
+      sha256 "7473ef4ca582f072397946e6c2d420577318ba7c3728ec917cab817e9b9fe5f5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.8/lux-v0.1.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0c2f8c472fb19725a58f6b6346a6eccfbb210ee3b87b20ab4a497961e18b7dae"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.9/lux-v0.1.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "57bb43166a1ae7f01203102bfd9259fbf1d224fa725ec796b142285983e9159e"
     end
     on_intel do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.8/lux-v0.1.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fb5dfa531a232046789fb91195887f5be878d2f1335ba8657b3dda5823e60209"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.9/lux-v0.1.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f01fd489295b24527cb7a5329c7300a9b9446d65fa4934cdfe059baf52b80839"
     end
   end
 
