@@ -1,28 +1,28 @@
 class LuxMux < Formula
   desc "Terminal multiplexer and agent workspace for Bright and other terminals"
   homepage "https://github.com/moonbase2090/lux-releases"
-  version "0.1.6"
-  license any_of: ["MIT", "Apache-2.0"]
+  version "0.1.7"
+  license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-aarch64-apple-darwin.tar.gz"
-      sha256 "2517877605eeccc24ba8010f34d0b585f9acd89b4966c3e13b710fc35c91d82f"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.7/lux-v0.1.7-aarch64-apple-darwin.tar.gz"
+      sha256 "462fcd058e2c3a87b1c7c2fa970d8e808434677361e9bf85e53a3080f0cad298"
     end
     on_intel do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-x86_64-apple-darwin.tar.gz"
-      sha256 "6a7e047f3ef11c79cea10185e782dc79ad9660d94cebf6293e949e68bb491816"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.7/lux-v0.1.7-x86_64-apple-darwin.tar.gz"
+      sha256 "ff4051c1c2ea67a731b05fcd4b5e6c914ca75e2aa4c51e4a045a95a8c70b928a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5feb0ef90875491912b88fa35ab27582564688a96bb3a84f88907bb489a37852"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.7/lux-v0.1.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8acf293605ff311a74d12100c979a4d7e94b369132bb053c09fbba8cdcec6a05"
     end
     on_intel do
-      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.6/lux-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "189e380a5f4c69231cb7b47991908215d1ffdec26566f47382a052eb90552b95"
+      url "https://github.com/moonbase2090/lux-releases/releases/download/v0.1.7/lux-v0.1.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5ade4e45f4620ed390ad4a5023b5ee1b4148e9f59d5a0c163eb1fd7e449f7a5c"
     end
   end
 
@@ -30,7 +30,7 @@ class LuxMux < Formula
 
   def install
     bin.install "lux"
-    doc.install "THIRD-PARTY.txt", "LICENSE-MIT", "LICENSE-APACHE"
+    doc.install "THIRD-PARTY.txt", "LICENSE"
   end
 
   test do
